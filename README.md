@@ -1,11 +1,11 @@
-# calendar-mcp
+# agenda-mcp
 
 MCP server that gives LLMs full access to your macOS Calendar app. Built on [JXA](https://developer.apple.com/library/archive/releasenotes/InterapplicationCommunication/RN-JavaScriptForAutomation/) (JavaScript for Automation) to talk directly to EventKit — no Swift compilation needed.
 
 ## Install
 
 ```sh
-npm install calendar-mcp
+npm install agenda-mcp
 ```
 
 ## Tools
@@ -30,7 +30,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
   "mcpServers": {
     "calendar": {
       "command": "npx",
-      "args": ["calendar-mcp"]
+      "args": ["agenda-mcp"]
     }
   }
 }
@@ -39,7 +39,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
 ### Claude Code
 
 ```sh
-claude mcp add calendar npx calendar-mcp
+claude mcp add calendar npx agenda-mcp
 ```
 
 ## Permissions
@@ -49,8 +49,8 @@ On first run, macOS will ask you to grant calendar access. If you see a "Not aut
 ## Development
 
 ```sh
-git clone https://github.com/onursagir/calendar-mcp.git
-cd calendar-mcp
+git clone https://github.com/onursagir/agenda-mcp.git
+cd agenda-mcp
 npm install
 npm run build    # compile TypeScript to dist/
 npm run dev      # run directly with tsx

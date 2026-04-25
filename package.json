@@ -1,10 +1,10 @@
 {
-  "name": "calendar-mcp",
+  "name": "agenda-mcp",
   "version": "1.0.0",
   "description": "MCP server for macOS Calendar app — lets LLMs read and manage your calendar events",
   "type": "module",
   "bin": {
-    "calendar-mcp": "./dist/index.js"
+    "agenda-mcp": "dist/index.js"
   },
   "files": [
     "dist"

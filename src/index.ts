@@ -13,7 +13,7 @@ import {
 } from "./calendar-service.js";
 
 const server = new McpServer({
-  name: "calendar-mcp",
+  name: "agenda-mcp",
   version: "1.0.0",
 });
 

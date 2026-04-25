@@ -1,4 +1,4 @@
-# calendar-mcp
+# agenda-mcp
 
 MCP server for macOS Calendar.app — gives LLMs read/write access to calendars via JXA.
 
